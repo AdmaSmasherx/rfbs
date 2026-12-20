@@ -1,0 +1,13 @@
+firmware/*.elf
+firmware/*.bin
+*.exe
+*.o
+*.map
+*.pyc
+__pycache__/
+.settings/
+.project
+.cproject
+.metadata/
+Debug/
+Release/
