@@ -1,5 +1,5 @@
 /* SPI0 polling, manual chip select, SC18IS600 in mode 3. */
-#include "K1921VG015.h"
+#include "../vendor/K1921VG015.h"
 #include "board.h"
 #include "range.h"
 

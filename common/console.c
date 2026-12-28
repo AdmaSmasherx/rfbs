@@ -1,5 +1,5 @@
 /* RETARGET for newlib: printf -> _write -> UART0 TX on PA1. */
-#include "K1921VG015.h"
+#include "../vendor/K1921VG015.h"
 #include "board.h"
 #include "range.h"
 #include <stdio.h>

@@ -1,5 +1,5 @@
 /* K1921VG015, polled master following the NIIET i2c_no_irq transfer model. */
-#include "K1921VG015.h"
+#include "../vendor/K1921VG015.h"
 #include "board.h"
 #include "range.h"
 

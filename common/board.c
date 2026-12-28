@@ -1,4 +1,4 @@
-#include "K1921VG015.h"
+#include "../vendor/K1921VG015.h"
 #include "board.h"
 
 void board_init(unsigned pin_a, unsigned pin_b, unsigned open_drain)
